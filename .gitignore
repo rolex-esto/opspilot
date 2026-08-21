@@ -1,0 +1,38 @@
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+*.secret
+credentials.json
+*.credentials
+secrets/
+*.token
+
+# Dependencies
+node_modules/
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs (may contain sensitive runtime data)
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+*.zip
+
+# Temp files
+tmp/
+temp/
+*.tmp
